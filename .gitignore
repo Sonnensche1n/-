@@ -1,0 +1,21 @@
+# Excel files (containing sensitive grades and student info)
+*.xlsx
+*.xls
+*.csv
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.env
+.venv
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
